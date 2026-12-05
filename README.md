@@ -1,4 +1,4 @@
-# 💰 Personal Expense Tracker
+#  Personal Expense Tracker
 
 ### A Smart and Simple Personal Finance Management Web Application
 
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 1. Project Overview
+##  1. Project Overview
 
 The **Personal Expense Tracker** is a web-based application developed to help individuals manage their personal finances efficiently.
 
@@ -20,7 +20,7 @@ This application provides a simple and organized platform where users can record
 
 The application features a clean dashboard that presents important financial information in an easy-to-understand format.
 
-## 🎯 2. Project Objectives
+##  2. Project Objectives
 
 The main objectives of this project are:
 
@@ -31,7 +31,7 @@ The main objectives of this project are:
 - To reduce the difficulty of manually tracking daily expenses.
 - To improve practical knowledge of frontend web development.
 
-## ✨ 3. Key Features
+##  3. Key Features
 
 ### 3.1 Dashboard
 
@@ -67,7 +67,7 @@ The main objectives of this project are:
 - Understand expense patterns.
 - View monthly financial information through the dashboard.
 
-## 🛠️ 4. Technologies Used
+##  4. Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -77,7 +77,7 @@ The main objectives of this project are:
 | Visual Studio Code | Development environment |
 | Git & GitHub | Version control and project hosting |
 
-## ⚙️ 5. How the Application Works
+##  5. How the Application Works
 
 The application follows a simple financial tracking workflow.
 
@@ -89,7 +89,7 @@ The application follows a simple financial tracking workflow.
 6. The user can edit or delete recorded transactions.
 7. The dashboard provides an overview of financial activities.
 
-## 📂 6. Project Structure
+##  6. Project Structure
 
 ```text
 Personal-Expense-Tracker/
@@ -104,7 +104,7 @@ Personal-Expense-Tracker/
 
 *Note: Update this structure according to the actual files in your repository.*
 
-## 🚀 7. Installation and Setup
+##  7. Installation and Setup
 
 Follow these steps to run the application locally.
 
@@ -130,7 +130,7 @@ code .
 
 **Step 5:** Start using the Personal Expense Tracker.
 
-## 💡 8. Practical Applications
+##  8. Practical Applications
 
 This application can be useful for:
 
@@ -140,7 +140,7 @@ This application can be useful for:
 - People interested in improving their financial habits.
 - Beginners learning about personal finance management.
 
-## 🔮 9. Future Enhancements
+##  9. Future Enhancements
 
 The following features can be considered for future development:
 
@@ -153,7 +153,7 @@ The following features can be considered for future development:
 - Mobile-responsive user interface.
 - Cloud-based data synchronization.
 
-## 📸 10. Application Preview
+##  10. Application Preview
 
 Add screenshots of your application here.
 
@@ -163,7 +163,7 @@ You can include:
 - Expense management screenshot.
 - Transaction history screenshot.
 
-## 🎓 11. Learning Outcomes
+##  11. Learning Outcomes
 
 Through this project, I aim to gain practical experience in:
 
@@ -175,7 +175,7 @@ Through this project, I aim to gain practical experience in:
 - Managing project files using Git and GitHub.
 - Understanding the software development workflow.
 
-## 👩‍💻 12. Developed By
+##  12. Developed By
 
 **Shankari T.**
 
@@ -183,17 +183,13 @@ B.Tech – Artificial Intelligence and Data Science
 
 Interests: Artificial Intelligence, Machine Learning and Web Development.
 
-GitHub: [Visit My GitHub Profile](https://github.com/shankari08)
-
-LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/shankari-chitrambalam-1279573a9/)
-
-## 📄 13. License
+##  13. License
 
 This project is developed for educational purposes and practical learning in web development.
 
 ---
 
-### ⭐ Support
+###  Support
 
 If you find this project interesting, consider giving this repository a star on GitHub!
 
